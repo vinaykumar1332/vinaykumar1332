@@ -124,12 +124,21 @@ Fast, responsive shopping that holds up on any phone.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vinaykumar1332&show_icons=true&hide_border=true&rank_icon=github&bg_color=071426&title_color=2CC0DE&text_color=C9D4E2&icon_color=087E9B&ring_color=087E9B" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinaykumar1332&layout=compact&hide_border=true&bg_color=071426&title_color=2CC0DE&text_color=C9D4E2" alt="Top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+  <img width="49%" alt="GitHub stats" src="./profile/stats-light.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+  <img width="49%" alt="Top languages" src="./profile/top-langs-light.svg">
+</picture>
 
-<img width="98%" src="https://streak-stats.demolab.com?user=vinaykumar1332&hide_border=true&background=071426&ring=087E9B&fire=2CC0DE&currStreakLabel=2CC0DE&sideLabels=C9D4E2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8FA1B8&stroke=123B68" alt="Streak stats"/>
+<br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinaykumar1332&bg_color=071426&color=C9D4E2&line=087E9B&point=2CC0DE&area=true&area_color=087E9B&hide_border=true&custom_title=Contributions%20this%20year" alt="Contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
+  <img width="98%" alt="Contribution snake" src="./profile/snake-light.svg">
+</picture>
 
 </div>
 
